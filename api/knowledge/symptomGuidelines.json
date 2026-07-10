@@ -1,0 +1,212 @@
+[
+  {
+    "id": "fever",
+    "keywords": ["fever", "temperature", "chills", "sweating", "hot"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/fever/index.html",
+    "summary": "Fever is a temporary increase in body temperature, often due to an illness. It is a sign that your body is fighting off infection. Stay hydrated and rest."
+  },
+  {
+    "id": "cough",
+    "keywords": ["cough", "coughing", "dry cough", "wet cough", "phlegm"],
+    "source": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/coughing",
+    "summary": "A cough is a reflex action to clear your airways of mucus and irritants. Persistent coughs should be monitored, especially if accompanied by fever or breathing issues."
+  },
+  {
+    "id": "sore_throat",
+    "keywords": ["sore throat", "throat pain", "pain swallowing", "swallowing difficulty", "itchy throat"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/sorethroat.html",
+    "summary": "Sore throat is pain, itchiness, or irritation of the throat that often worsens when you swallow. Most sore throats are caused by viral infections like cold or flu."
+  },
+  {
+    "id": "headache",
+    "keywords": ["headache", "migraine", "head pain", "throbbing head", "tension headache"],
+    "source": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/headache-disorders",
+    "summary": "Headache is pain in any region of the head. It can be a primary disorder or secondary to other conditions like stress, dehydration, or viral infections."
+  },
+  {
+    "id": "chest_pain",
+    "keywords": ["chest pain", "angina", "chest pressure", "tight chest", "chest tightness"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/heartdisease/signs_symptoms.html",
+    "summary": "Chest pain can range from a sharp stab to a dull ache. It can indicate a serious heart condition or muscle strain. Seek emergency care if it is severe or radiates."
+  },
+  {
+    "id": "abdominal_pain",
+    "keywords": ["abdominal pain", "stomach ache", "belly pain", "stomach cramp", "abdo pain"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/abdominalpain.html",
+    "summary": "Abdominal pain is pain that you feel anywhere between your chest and groin. Causes include indigestion, gas, infection, or more serious conditions."
+  },
+  {
+    "id": "rash",
+    "keywords": ["rash", "itchy skin", "hives", "skin redness", "eczema"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/rash/index.html",
+    "summary": "A skin rash is a noticeable change in the texture or color of your skin. It can be caused by allergies, contact with irritants, or viral infections."
+  },
+  {
+    "id": "fatigue",
+    "keywords": ["fatigue", "tiredness", "exhaustion", "weakness", "lethargy"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/fatigue.html",
+    "summary": "Fatigue is a feeling of weariness, tiredness, or lack of energy. It is a common symptom of infections, chronic conditions, stress, or poor sleep."
+  },
+  {
+    "id": "nausea",
+    "keywords": ["nausea", "feeling sick", "queasy", "stomach upset", "sick to stomach"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/nauseaandvomiting.html",
+    "summary": "Nausea is an unease of the stomach that often comes before vomiting. It has many causes, including viral gastroenteritis, motion sickness, or food poisoning."
+  },
+  {
+    "id": "shortness_of_breath",
+    "keywords": ["shortness of breath", "difficulty breathing", "breathless", "dyspnea", "gasping"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/copd/features/shortness-of-breath.html",
+    "summary": "Shortness of breath is an intense tightness in the chest, air hunger, or difficulty breathing. It requires medical evaluation, especially if sudden or severe."
+  },
+  {
+    "id": "dizziness",
+    "keywords": ["dizziness", "lightheaded", "vertigo", "spinning", "unsteady"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/dizziness.html",
+    "summary": "Dizziness is a term used to describe a range of sensations, such as feeling faint, woozy, weak, or unsteady. It can result from dehydration or inner ear issues."
+  },
+  {
+    "id": "back_pain",
+    "keywords": ["back pain", "backache", "lower back pain", "spine pain"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/backpain.html",
+    "summary": "Back pain is one of the most common medical problems. It can range from a dull, constant ache to a sudden, sharp pain, often caused by muscle strain."
+  },
+  {
+    "id": "joint_pain",
+    "keywords": ["joint pain", "arthralgia", "knee pain", "elbow pain", "arthritis"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/arthritis/basics/joint-pain.html",
+    "summary": "Joint pain can affect one or more joints and may be caused by injury, arthritis, or viral infections. Gentle movement and warm/cold packs can help."
+  },
+  {
+    "id": "earache",
+    "keywords": ["earache", "ear pain", "clogged ear", "otitis"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/eardisorders.html",
+    "summary": "Earaches are common, especially in children. They can be caused by fluid build-up, infection in the middle ear, or a foreign object."
+  },
+  {
+    "id": "diarrhea",
+    "keywords": ["diarrhea", "loose stools", "watery poop", "runny stomach"],
+    "source": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "summary": "Diarrhea is the passage of three or more loose or liquid stools per day. It can cause dehydration, so replacing lost fluids and electrolytes is critical."
+  },
+  {
+    "id": "vomiting",
+    "keywords": ["vomiting", "throw up", "puke", "throwing up"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/nauseaandvomiting.html",
+    "summary": "Vomiting is the forceful expulsion of the contents of one's stomach. It is often caused by viral infections, food contamination, or motion sickness."
+  },
+  {
+    "id": "constipation",
+    "keywords": ["constipation", "hard stool", "cannot poop", "infrequent bowel movement"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/constipation.html",
+    "summary": "Constipation means having fewer than three bowel movements a week or having stools that are hard, dry, and difficult to pass. High fiber and water intake help."
+  },
+  {
+    "id": "runny_nose",
+    "keywords": ["runny nose", "congestion", "nasal congestion", "stuffy nose", "sneezing"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/surveillance/nrevss/index.html",
+    "summary": "A runny or stuffy nose is a common symptom of colds, allergies, or sinus infections. Saline sprays and staying hydrated can provide relief."
+  },
+  {
+    "id": "stiff_neck",
+    "keywords": ["stiff neck", "neck pain", "neck stiffness", "cannot turn head"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/meningitis/index.html",
+    "summary": "A stiff neck is a common muscle issue but can be a sign of meningitis if accompanied by high fever, headache, and light sensitivity. Seek immediate care if so."
+  },
+  {
+    "id": "heartburn",
+    "keywords": ["heartburn", "acid reflux", "indigestion", "burning chest"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/heartburn.html",
+    "summary": "Heartburn is a painful burning feeling in your chest or throat, occurring when stomach acid backs up into the esophagus. Avoid trigger foods."
+  },
+  {
+    "id": "bloating",
+    "keywords": ["bloating", "swollen stomach", "gas pain", "flatulence"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/gas.html",
+    "summary": "Bloating is a feeling of fullness or swelling in the abdomen, often caused by swallowed air, gas production during digestion, or certain foods."
+  },
+  {
+    "id": "urinary_pain",
+    "keywords": ["urinary pain", "burning urination", "uti", "pain peeing"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/uti/index.html",
+    "summary": "Pain or burning during urination is a common symptom of a urinary tract infection (UTI). Increased fluid intake is recommended, and a doctor should be consulted."
+  },
+  {
+    "id": "muscle_aches",
+    "keywords": ["muscle aches", "myalgia", "body aches", "sore muscles"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/flu/symptoms/flu-symptoms.html",
+    "summary": "Muscle aches are common with viral infections like flu or COVID-19. They can also occur after physical exertion. Rest and hydration are helpful."
+  },
+  {
+    "id": "insomnia",
+    "keywords": ["insomnia", "cannot sleep", "sleep difficulty", "waking up", "poor sleep"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/sleepdisorders.html",
+    "summary": "Insomnia is a common sleep disorder where you have trouble falling or staying asleep. Good sleep hygiene and avoiding caffeine before bed can help."
+  },
+  {
+    "id": "anxiety",
+    "keywords": ["anxiety", "panic attack", "worry", "nervousness", "heart racing"],
+    "source": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+    "summary": "Anxiety disorders are characterized by excessive fear and worry. Symptoms include restlessness, rapid heart rate, and tension. Deep breathing helps."
+  },
+  {
+    "id": "itching",
+    "keywords": ["itching", "itchy", "pruritus", "skin irritation"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/itching.html",
+    "summary": "Itching is an irritating sensation that makes you want to scratch. It can be caused by dry skin, insect bites, allergies, or skin conditions."
+  },
+  {
+    "id": "swollen_ankles",
+    "keywords": ["swollen ankles", "swollen feet", "edema", "foot swelling"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/fluidbalance.html",
+    "summary": "Swollen ankles or feet occur when fluid builds up in the tissues. It can be caused by standing for long periods, pregnancy, or cardiovascular issues."
+  },
+  {
+    "id": "eye_redness",
+    "keywords": ["eye redness", "red eye", "pink eye", "conjunctivitis", "itchy eyes"],
+    "source": "CDC",
+    "url": "https://www.cdc.gov/conjunctivitis/index.html",
+    "summary": "Eye redness can be caused by allergies, dry eyes, strain, or infections like pink eye (conjunctivitis). Avoid rubbing the eyes and wash hands frequently."
+  },
+  {
+    "id": "wheezing",
+    "keywords": ["wheezing", "wheeze", "whistling breath", "asthma attack"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/wheezing.html",
+    "summary": "Wheezing is a high-pitched whistling sound made while breathing, often associated with asthma, bronchitis, or allergies. It warrants medical attention."
+  },
+  {
+    "id": "hair_loss",
+    "keywords": ["hair loss", "shedding hair", "alopecia", "hair thinning"],
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/hairloss.html",
+    "summary": "Hair loss can occur due to genetics, hormonal changes, medical conditions, or stress. It is usually gradual but sudden loss should be evaluated."
+  }
+]
